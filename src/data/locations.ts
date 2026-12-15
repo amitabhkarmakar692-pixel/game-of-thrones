@@ -108,7 +108,7 @@ export const LOCATIONS: MapLocation[] = [
     summary: 'Primary headquarters of the Night’s Watch at the base of the 700-foot Wall and northern terminus of the Kingsroad.',
     lore: 'Castle Black has no southern curtain walls so it can never be turned against the Seven Kingdoms. Its winched iron cage lifts rangers to the icy top of the Wall.',
     notableFeatures: ['700-Foot Ice Wall', 'Winch Cage Elevator', 'Lord Commander’s Tower', 'Tunnel Gate', 'Library Vaults'],
-    imageUrl: '/src/assets/images/place_castle_black_1797277342976.jpg',
+    imageUrl: './src/assets/images/place_castle_black_1797277342976.jpg',
     hasBlueprint: true,
     timeline: [
       { year: '~8,000 BC', title: 'Raising of the Wall', detail: 'Brandon the Builder constructs the 300-mile barrier of ice and ancient wards.' },
@@ -221,7 +221,7 @@ export const LOCATIONS: MapLocation[] = [
     summary: 'Ancestral seat of House Stark and capital of the North, warmed year-round by subterranean hot springs piped through its granite walls.',
     lore: 'Spanning several acres within double granite curtain walls, Winterfell encloses an ancient three-acre Godswood with a heart tree and deep vaulted crypts holding the Kings of Winter.',
     notableFeatures: ['The Godswood & Heart Tree', 'Geothermal Hot Springs', 'Stark Crypts', 'First Keep & Broken Tower', 'Winter Town'],
-    imageUrl: '/src/assets/images/place_winterfell_1797277342395.jpg',
+    imageUrl: './src/assets/images/place_winterfell_1797277342395.jpg',
     hasBlueprint: true,
     timeline: [
       { year: '~8,000 BC', title: 'Founding by Brandon the Builder', detail: 'Winterfell is erected over geothermal springs in the heart of the North.' },
@@ -753,7 +753,7 @@ export const LOCATIONS: MapLocation[] = [
     summary: 'Capital of the Seven Kingdoms built across three hills overlooking Blackwater Bay and the mouth of the Blackwater Rush.',
     lore: 'Founded where Aegon the Conqueror first landed in Westeros, the walled metropolis houses the Red Keep atop Aegon’s High Hill, the Great Sept of Baelor on Visenya’s Hill, and the ruined Dragonpit on Rhaenys’s Hill.',
     notableFeatures: ['The Red Keep & Iron Throne', 'Great Sept of Baelor', 'Dragonpit Ruins', 'Flea Bottom', 'Mud Gate & Harbor Chain'],
-    imageUrl: '/src/assets/images/place_kings_landing_1797277341848.jpg',
+    imageUrl: './src/assets/images/place_kings_landing_1797277341848.jpg',
     hasBlueprint: true,
     isPort: true,
     timeline: [
@@ -779,7 +779,7 @@ export const LOCATIONS: MapLocation[] = [
     summary: 'Volcanic island fortress shaped from fused black Valyrian stone on the slopes of smoking Dragonmont.',
     lore: 'Westernmost outpost of the Valyrian Freehold and ancestral Westerosi stronghold of House Targaryen. Inside the Chamber of the Painted Table lies a carved relief map of the Seven Kingdoms.',
     notableFeatures: ['Chamber of the Painted Table', 'Dragonmont Volcano', 'Dragonglass Caverns', 'Stone Drum Tower'],
-    imageUrl: '/src/assets/images/place_dragonstone_1797277343971.jpg',
+    imageUrl: './src/assets/images/place_dragonstone_1797277343971.jpg',
     isPort: true,
     timeline: [
       { year: '114 BC', title: 'Targaryen Relocation', detail: 'House Targaryen moves to Dragonstone twelve years before the Doom of Valyria.' },
@@ -892,7 +892,7 @@ export const LOCATIONS: MapLocation[] = [
     summary: 'Oldest city in Westeros, seat of the Citadel’s Maesters, the Starry Sept, and the colossal 800-foot Hightower beacon.',
     lore: 'Built at the mouth of the Honeywine on Whispering Sound, Oldtown is the intellectual, commercial, and historical heart of the continent.',
     notableFeatures: ['The Hightower (800 ft)', 'The Citadel & Grand Library', 'Starry Sept', 'Honeywine Quays', 'Battle Isle'],
-    imageUrl: '/src/assets/images/place_oldtown_1797277343120.jpg',
+    imageUrl: './src/assets/images/place_oldtown_1797277343120.jpg',
     hasBlueprint: true,
     isPort: true,
     timeline: [
@@ -1099,7 +1099,7 @@ export const LOCATIONS: MapLocation[] = [
     summary: 'Wealthy canal-laced lagoon metropolis guarded by the colossal bronze Titan of Braavos, home to the Iron Bank and House of Black and White.',
     lore: 'Founded in secret by escaped Valyrian slaves, Braavos spans over a hundred marsh islands connected by arched stone bridges and produces a war galley per day at its Arsenal.',
     notableFeatures: ['The Titan of Braavos', 'Iron Bank of Braavos', 'House of Black and White', 'The Arsenal', 'Ragman’s Harbor'],
-    imageUrl: '/src/assets/images/place_braavos_1797277342400.jpg',
+    imageUrl: './src/assets/images/place_braavos_1797277342400.jpg',
     hasBlueprint: true,
     isPort: true,
     timeline: [
