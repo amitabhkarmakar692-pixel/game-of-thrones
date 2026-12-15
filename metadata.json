@@ -1,0 +1,8 @@
+{
+  "name": "Westeros Maps",
+  "description": "Interactive Google Maps-style atlas of Westeros and Essos with detailed cartography, multi-layer map views, city blueprints, and multi-mode route directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
